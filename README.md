@@ -64,6 +64,13 @@ This demonstrates why the application distinguishes verified information, uncert
 - Received a displayed Build Lab score of **83/100**.
 - Achieved 10/10 implementation points and 5/5 build recovery points on the dashboard.
 
+- ## Screenshots
+
+### Research Report Output
+<img width="947" height="389" alt="Screenshot 2026-12-18 114336" src="https://github.com/user-attachments/assets/5a2f29d9-9a78-497d-8048-782c89b35426" />
+
+<img width="944" height="392" alt="Screenshot 2026-12-18 114414" src="https://github.com/user-attachments/assets/05a7729a-8b13-4171-b773-56a571efb61a" />
+
 ## My Contribution
 
 - Developed the project concept and problem definition.
